@@ -75,6 +75,20 @@ namespace reveria_Stadistics_Structs
         }
 
         #endregion
+
+        #region Proyectiles 
+        [System.Serializable]
+        public struct Enviorment_Proyectiles
+        {
+            [Range (1f, 5f)] public float Proyectile_Speed; 
+            [Range (1f, 10f)] public float Proyectile_Damage; 
+            public float Distance_Before_Proyectile_Destroy;
+            public bool it_sExplote;
+            public GameObject Proyectile; 
+            
+        }
+
+        #endregion
     }
 
 }
