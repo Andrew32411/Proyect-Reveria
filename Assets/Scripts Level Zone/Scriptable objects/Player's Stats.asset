@@ -12,23 +12,30 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c8b8440a05271954d8bd027fa3e47536, type: 3}
   m_Name: Player's Stats
   m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
+  Revivietime_ForAllCharacters: 5
+  Iframes_OnHit: 0.25
+  Iframes_OnEnviormnetDamage: 1
+  OnIframes_BossSpecialAttack: 1.25
   RespawnTime: 1
   LowDamageEnviorment: 1
   MediumDamageEnviorment: 3
   ExtremeDamageEnviorment: 4.5
-  Money: 0
   _Arkhalis_HP: 10
-  _Arkhalis_Resistance: 0
-  _Arkhalis_Melee_Damage: 1
+  _Arkhalis_Resistance: 2
+  _Arkhalis_Melee_Damage: 2
   _Arkhalis_ongRange_Damage: 0.5
   _Arkhalis_HealthDamageRatio: 10
   NumberofHealthHealth: 1
+  _Arkhalis_Speed: 5
+  _Arkhais_RunSpeed: 15
   _Ariamis_HP: 5
   _Ariamis_Resistance: 0
-  _Ariamis_Melee_Damage: 0.5
-  _Ariamis_ongRange_Damage_Charge: 2
-  _Ariamis_ongRange_Damage_Notcharge: 0.5
-  _Ariamis_RedCrystal_Damage_Range: 4
+  _Ariamis_Melee_Damage: 1
+  _Ariamis_ongRange_Damage_Charge: 4
+  _Ariamis_ongRange_Damage_Notcharge: 1
+  _Ariamis_RedCrystal_Damage_Range: 8
   _Ariamis_MagicContainerStack: 20
   _AriamisGaingofMagicStack: 1
   _Ariamis_HealethRatio: 1
+  Ariamis_Speed: 5
+  _Ariamis_RunSpeed: 15

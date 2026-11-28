@@ -85,6 +85,8 @@ namespace reveria_Stadistics_Structs
             public float Distance_Before_Proyectile_Destroy;
             public bool it_sExplote;
             public GameObject Proyectile; 
+
+            [Range (1f,6f)] public float cooldown_BetweenProyectiles; 
             
         }
 
