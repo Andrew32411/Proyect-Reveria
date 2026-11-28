@@ -19,6 +19,7 @@ public class PlayerStats : ScriptableObject
     [Header("Both Players Stadistics")]
 
     [Header("Arkhalis")]
+    public bool _Arkhalis_Isdead_ = false;
     [Range (5f, 10f)] public float _Arkhalis_HP = 5; 
     [Range (0f,2f)] public float _Arkhalis_Resistance = 0f;
 
@@ -30,6 +31,8 @@ public class PlayerStats : ScriptableObject
     [Range(1f, 100f)] public float _Arkhais_RunSpeed = 15f;
 
     [Header("Ariamis")]
+
+    public bool _Ariamis_Isdead_ = false;
     [Range (5f, 10f)] public float _Ariamis_HP = 5; 
     [Range (0f,2f)] public float _Ariamis_Resistance = 0f;
     [Range (0.5f,3f)] public float _Ariamis_Melee_Damage = 0.5f; 

@@ -8,6 +8,7 @@
 using UnityEngine; 
 public class Arkhalis_Movement_Manager : Movement_Manager_Abstract
 {
+
     
     protected override void Update()
     {
