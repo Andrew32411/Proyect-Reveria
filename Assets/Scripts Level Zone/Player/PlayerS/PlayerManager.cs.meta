@@ -1,2 +1,14 @@
 fileFormatVersion: 2
 guid: c5fcba41e50327a4f92bcf3542172ef4
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - GManager: {instanceID: 0}
+  - IframesLibrary: {instanceID: 0}
+  - Stats: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

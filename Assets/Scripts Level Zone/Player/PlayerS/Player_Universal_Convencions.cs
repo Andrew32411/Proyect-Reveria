@@ -6,6 +6,6 @@ public class Player_Universal_Convencions : MonoBehaviour , Reveria_Contract_Bro
 
     public void _PlayerReciveDamage_Contract(float Damage)
     {
-        Pmanager.Ariamis_HPstatus -= Damage;
+        if (Pmanager != null) Pmanager.ApplyDamageAndTriggerIframes(Damage);
     }
 }

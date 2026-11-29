@@ -1,11 +1,13 @@
 using System.Collections.Generic;
 using RMC.Player_Interaction.ThePlayerGeneralManager;
+using RMC.Player_Interaction.Damage_Interaction;
 using UnityEngine;
 
 public class PlayerManager : MonoBehaviour , Reveria_Contract_Broker
 {
     [Header ("References")]
     public RMC_ThePlayerGeneralManager GManager;
+    private IFrames IframesLibrary;
     [Header ("IsPlayerDead?")]
 
     public bool Is_ArkhalisDead = false; 
@@ -38,6 +40,8 @@ public class PlayerManager : MonoBehaviour , Reveria_Contract_Broker
     {
         Arkhalis_HPStatus = GManager.ArkhalisHPStatus_AfterUpgrades;
         Ariamis_HPstatus = GManager.AriamisHPStatus_AfterUpgrades; 
+        IframesLibrary = gameObject.AddComponent<IFrames>();
+
     }
 
     public void HealthAllPlayers()
@@ -55,5 +59,33 @@ public class PlayerManager : MonoBehaviour , Reveria_Contract_Broker
     {
         Ariamis_HPstatus = HP_Status;
     }
-    
+    void Update()
+{
+    if (IframesLibrary != null) _Iframes = IframesLibrary.FromLibrary_Dot_Iframes;
+}
+
+public void ApplyDamageAndTriggerIframes(float Damage)
+{
+    if (!_CanResiveDamage || _Iframes) return;
+
+    float validDamage = Mathf.Clamp(Mathf.Floor(Damage * 2f) / 2f, 0.5f, 1f);
+
+    if (_IsArkhalisActive && !Is_ArkhalisDead)
+    {
+        Arkhalis_HPStatus -= validDamage;
+        if (Arkhalis_HPStatus <= 0f) { Arkhalis_HPStatus = 0f; Is_ArkhalisDead = true; }
+    }
+    else if (_IsAriamisActive && !Is_AriamisDead)
+    {
+        Ariamis_HPstatus -= validDamage;
+        if (Ariamis_HPstatus <= 0f) { Ariamis_HPstatus = 0f; Is_AriamisDead = true; }
+    }
+
+    if (IframesLibrary != null && Stats != null)
+    {
+        IframesLibrary.Iframes_Active(Stats.Iframes_OnHit);
+        _Iframes = true;
+    }
+}
+
 }
