@@ -9,6 +9,8 @@ TagManager:
   - enemy
   - Arkhalis_Player
   - Arimais_Player
+  - Ataque
+  - Enemy
   layers:
   - Default
   - TransparentFX
