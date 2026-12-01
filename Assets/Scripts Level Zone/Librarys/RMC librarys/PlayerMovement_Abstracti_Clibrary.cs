@@ -138,9 +138,14 @@ public abstract class Movement_Manager_Abstract : MonoBehaviour
 
         }
         
-        if (RMC_ThePlayerGeneralManager.Game_Data_FromSave._WalljumpIsAllow)
+        //! URGENTE para Rosary: esta línea me daba error al arrancar porque
+        //! Game_Data_FromSave a veces llega vacío al inicio.
+        //! Lo dejé así para que no trabe el juego y quede claro que hay que revisar cuándo se carga.
+        if (RMC_ThePlayerGeneralManager.Game_Data_FromSave != null &&
+            RMC_ThePlayerGeneralManager.Game_Data_FromSave._WalljumpIsAllow)
         {
             WallJumpCheck();
+            
         }
 
         if (RMC_ThePlayerGeneralManager.Game_Data_FromSave._WallSlideisAllow)
